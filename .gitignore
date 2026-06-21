@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Google Sheets credentials
+credentials.json
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+*.csv
